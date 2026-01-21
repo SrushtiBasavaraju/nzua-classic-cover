@@ -1,0 +1,8 @@
+{
+  "extend" : "BaseProduct",
+  "abstract" : false,
+  "defaultTermDuration" : 0,
+  "displayName" : "Motorcycle Cover",
+  "contents" : [ "MotorcycleVehicleExposure+", "TrailerExposure*", "RoadsideAssistanceExposure?" ],
+  "documents" : [ "ClassicCoverPolicyWording", "MotorcyclePreRenewal", "MotorcyclePolicySchedule", "MotorcycleQuoteSchedule", "RoadsideAssistancePolicyWording", "ClassicProposalForm" ]
+}

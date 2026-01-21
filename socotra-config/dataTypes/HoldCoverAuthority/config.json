@@ -1,0 +1,20 @@
+{
+  "displayName" : "Hold Cover Authority",
+  "abstract" : false,
+  "data" : {
+    "direct" : {
+      "displayName" : "Direct days",
+      "type" : "int",
+      "defaultValue" : "0",
+      "min" : "0",
+      "max" : "360"
+    },
+    "broker" : {
+      "displayName" : "Broker days",
+      "type" : "int",
+      "defaultValue" : "0",
+      "min" : "0",
+      "max" : "360"
+    }
+  }
+}

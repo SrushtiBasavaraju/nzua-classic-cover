@@ -1,0 +1,6 @@
+{
+  "extend" : "BaseVehicleExposure",
+  "abstract" : false,
+  "displayName" : "Prestige - Vehicle Exposure",
+  "contents" : [ "PrestigeFullCover?", "RestorationLaidUp?", "RoadRaceRally?", "DedicatedCompetitionCover?", "PCTPO?" ]
+}

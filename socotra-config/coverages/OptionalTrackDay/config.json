@@ -1,0 +1,16 @@
+{
+  "abstract" : false,
+  "displayName" : "Track Day",
+  "data" : {
+    "trackDayDetails" : {
+      "displayName" : "Track Day Details",
+      "type" : "TrackDayDetails",
+      "scope" : "P"
+    },
+    "bespokeTerms" : {
+      "displayName" : "Bespoke Terms",
+      "type" : "CustomCoverageTerm*",
+      "scope" : "P"
+    }
+  }
+}

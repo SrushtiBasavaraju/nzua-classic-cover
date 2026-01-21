@@ -1,0 +1,17 @@
+{
+  "displayName" : "Criminal Conviction Disclosure Details",
+  "abstract" : false,
+  "data" : {
+    "policyDisclosureCriminalConvictionDate" : {
+      "displayName" : "Date of conviction",
+      "type" : "date?",
+      "scope" : "P"
+    },
+    "policyDisclosureCriminalConvictionDetails" : {
+      "displayName" : "Details (incl prison time served)",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

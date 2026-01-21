@@ -1,0 +1,33 @@
+{
+  "type" : "limit",
+  "displayName" : "Accessories",
+  "options" : {
+    "pc_accessoriesLimit" : {
+      "displayName" : "(Prestige) Limit $5,000",
+      "value" : 5000,
+      "tag" : "Limit $5,000",
+      "displayHints" : {
+        "displayName" : "(Prestige) Limit $5,000",
+        "displayOrder" : -1
+      }
+    },
+    "cc_accessoriesLimit" : {
+      "displayName" : "(Classic) Limit $1,500",
+      "value" : 1500,
+      "tag" : "Limit $1,500",
+      "displayHints" : {
+        "displayName" : "(Classic) Limit $1,500",
+        "displayOrder" : -1
+      }
+    },
+    "motorcycle_accessoriesLimit" : {
+      "displayName" : "(Motorcycle) Limit $1,500",
+      "value" : 1500,
+      "tag" : "Limit $1,500",
+      "displayHints" : {
+        "displayName" : "(Motorcycle) Limit $1,500",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

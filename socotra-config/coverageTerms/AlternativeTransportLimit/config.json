@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Alternative Transport",
+  "options" : {
+    "pc_alternativeTransportLimit" : {
+      "displayName" : "Limit $7,500, Excess $500",
+      "value" : 7500,
+      "tag" : "Limit $7,500, Excess $500",
+      "displayHints" : {
+        "displayName" : "Limit $7,500, Excess $500",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

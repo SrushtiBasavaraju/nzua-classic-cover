@@ -1,0 +1,108 @@
+{
+  "abstract" : true,
+  "defaultTermDuration" : 365,
+  "displayName" : "Base Product",
+  "defaultDurationBasis" : "days",
+  "eligibleAccountTypes" : [ "PersonAccount", "OrganisationAccount" ],
+  "contents" : [ "PartsAccessoriesLocationExposure*" ],
+  "documents" : [ "CertificateOfCover" ],
+  "charges" : [ "fAUnderwriterPremiumTotal", "fAServiceMarginTotal", "fACompanyPremiumTotal", "fAFENZLevyTotal", "fAInvoiceGSTTotal", "fAInvoicePremiumTotal", "underwriterPremiumTotal", "serviceMarginTotal", "companyPremiumTotal", "fENZLevyTotal", "invoiceGSTTotal", "invoicePremiumTotal", "underwriterCommissionRateTotal", "underwriterCommissionAmountTotal", "underwriterCommissionGSTTotal", "insurerNetPremiumTotal", "insurerFENZLevyTotal", "insurerGSTTotal", "insurerTotalTotal", "brokerageRateTotal", "brokerageAmountTotal", "brokerageGSTTotal", "referralPartnerCommissionRateTotal", "referralPartnerAmountTotal", "referralPartnerGSTTotal", "fundingMonthlyAmount", "fundingWeeklyAmount", "fundingFortnightlyAmount", "fundingQuarterlyAmount" ],
+  "data" : {
+    "standardCoverageTerms" : {
+      "displayName" : "Standard Coverage Terms",
+      "type" : "CustomCoverageTerm*",
+      "scope" : "P"
+    },
+    "bespokeTerms" : {
+      "displayName" : "Bespoke Terms",
+      "type" : "CustomCoverageTerm*",
+      "scope" : "P"
+    },
+    "totalSumInsured" : {
+      "displayName" : "Total Sum Insured",
+      "type" : "decimal",
+      "scope" : "P"
+    },
+    "quoteReference" : {
+      "displayName" : "Quote Reference",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "comments" : {
+      "displayName" : "Comments",
+      "type" : "Comments*",
+      "scope" : "P"
+    },
+    "referralPartners" : {
+      "displayName" : "Referral Partners",
+      "type" : "ReferralPartner*",
+      "scope" : "P"
+    },
+    "coPolicyHolder" : {
+      "displayName" : "Co-Policy Holder(s)",
+      "type" : "CoPolicyHolder*",
+      "scope" : "P"
+    },
+    "policyDisclosureDetails" : {
+      "displayName" : "Policy Disclosure Details",
+      "type" : "PolicyDisclosureDetails",
+      "scope" : "P"
+    },
+    "broker" : {
+      "displayName" : "Broker",
+      "type" : "PolicyBrokerDetails?",
+      "scope" : "P"
+    },
+    "locationExposureUIFlag" : {
+      "displayName" : "Would you like optional accessories or spare parts cover?",
+      "type" : "boolean",
+      "scope" : "P",
+      "defaultValue" : "false"
+    },
+    "gtClubMembershipExposureUIFlag" : {
+      "displayName" : "Are you a GT Club Member?",
+      "type" : "boolean",
+      "scope" : "P",
+      "defaultValue" : "false"
+    },
+    "trailerExposureUIFlag" : {
+      "displayName" : "Would you like optional trailer cover?",
+      "type" : "boolean",
+      "scope" : "P",
+      "defaultValue" : "false"
+    },
+    "roadsideAssistanceExposureUIFlag" : {
+      "displayName" : "Would you like roadside assistance?",
+      "type" : "boolean",
+      "scope" : "P",
+      "defaultValue" : "false"
+    },
+    "underwritingAuthorityLevel" : {
+      "displayName" : "Underwriting Authority Level",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "policyTransactionType" : {
+      "displayName" : "Transaction Type",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "New Business",
+      "maxLength" : 20000,
+      "options" : [ "New Business", "Renewal", "Endorsement" ]
+    },
+    "signatureMetaData" : {
+      "displayName" : "Signature MetaData",
+      "type" : "SignatureMetaData?",
+      "scope" : "P"
+    }
+  },
+  "staticData" : {
+    "cancellationDetails" : {
+      "displayName" : "Cancellation Details",
+      "type" : "CancellationDetails*"
+    }
+  },
+  "numberingPlan" : "PolicyNumberingPlan"
+}

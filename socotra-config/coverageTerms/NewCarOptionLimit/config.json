@@ -1,0 +1,24 @@
+{
+  "type" : "limit",
+  "displayName" : "New Car Option",
+  "options" : {
+    "motorcycle_newCarOptionLimit" : {
+      "displayName" : "(Motorcycle) Less than 12 months old and less than 15,000 kilometers",
+      "value" : 0,
+      "tag" : "Less than 12 months old and less than 15,000 kilometers",
+      "displayHints" : {
+        "displayName" : "(Motorcycle) Less than 12 months old and less than 15,000 kilometers",
+        "displayOrder" : -1
+      }
+    },
+    "cc_newCarOptionLimit" : {
+      "displayName" : "(Classic) Less than 12 months old and less than 15,000 kilometers",
+      "value" : 0,
+      "tag" : "Less than 12 months old and less than 15,000 kilometers",
+      "displayHints" : {
+        "displayName" : "(Classic) Less than 12 months old and less than 15,000 kilometers",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

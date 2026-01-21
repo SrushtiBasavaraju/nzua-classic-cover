@@ -1,0 +1,34 @@
+{
+  "abstract" : false,
+  "displayName" : "Roadside Assistance Exposure",
+  "charges" : [ "fACompanyPremium", "fAInvoiceGST", "fAInvoicePremium", "fAServiceMargin", "fAUnderwriterPremium", "underwriterPremium", "serviceMargin", "companyPremium", "invoiceGST", "invoicePremium", "underwriterCommissionRate", "underwriterCommissionAmount", "underwriterCommissionGST", "insurerNetPremium", "insurerGST", "insurerTotal", "brokerageRate", "brokerageAmount", "brokerageGST", "referralPartnerCommissionRate", "referralPartnerAmount", "referralPartnerGST" ],
+  "data" : {
+    "insurerShortName" : {
+      "displayName" : "Insurer Short Name",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "aggregatedAdditionalTerms" : {
+      "displayName" : "Aggregated Additional Terms",
+      "type" : "AggregatedAdditionalTerms",
+      "scope" : "P"
+    },
+    "bespokeTerms" : {
+      "displayName" : "Bespoke Terms",
+      "type" : "CustomCoverageTerm*",
+      "scope" : "P"
+    },
+    "overrideDetails" : {
+      "displayName" : "Override Details",
+      "type" : "OverrideDetails?",
+      "scope" : "P"
+    },
+    "overrideFlag" : {
+      "displayName" : "Override Flag",
+      "type" : "boolean",
+      "scope" : "P",
+      "defaultValue" : "false"
+    }
+  }
+}

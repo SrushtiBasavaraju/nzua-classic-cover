@@ -1,0 +1,30 @@
+{
+  "displayName" : "Insurer Financial Strength Rating",
+  "abstract" : false,
+  "data" : {
+    "provider" : {
+      "displayName" : "Provider Name",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "rating" : {
+      "displayName" : "Strength Rating",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "ratingDescription" : {
+      "displayName" : "Strength Rating Description",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "ratingScaleDescription" : {
+      "displayName" : "Strength Rating Scale Description",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

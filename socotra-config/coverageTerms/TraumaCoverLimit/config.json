@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Trauma Cover",
+  "options" : {
+    "pc_traumaCoverLimit" : {
+      "displayName" : "Limit $2,000 per event",
+      "value" : 0,
+      "tag" : "Limit $2,000 per event",
+      "displayHints" : {
+        "displayName" : "Limit $2,000 per event",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

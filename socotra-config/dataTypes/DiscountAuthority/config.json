@@ -1,0 +1,36 @@
+{
+  "displayName" : "Discount Authority",
+  "abstract" : false,
+  "data" : {
+    "licenceHolder" : {
+      "displayName" : "License Holder",
+      "type" : "string?",
+      "minLength" : 3,
+      "maxLength" : 20000
+    },
+    "prestigeCar" : {
+      "displayName" : "Prestige Car discount at %",
+      "type" : "int?",
+      "min" : "0",
+      "max" : "100"
+    },
+    "classicMotorcycle" : {
+      "displayName" : "Classic Motorcycle discount at %",
+      "type" : "int?",
+      "min" : "0",
+      "max" : "100"
+    },
+    "modernMotorcycle" : {
+      "displayName" : "Modern Motorcycle discount at %",
+      "type" : "int?",
+      "min" : "0",
+      "max" : "100"
+    },
+    "classicCar" : {
+      "displayName" : "Classic Car discount at %",
+      "type" : "int?",
+      "min" : "0",
+      "max" : "100"
+    }
+  }
+}

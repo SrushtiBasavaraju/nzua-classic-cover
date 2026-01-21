@@ -1,0 +1,28 @@
+{
+  "abstract" : false,
+  "displayName" : "Vehicle Exposure",
+  "charges" : [ "bookUnderwriterPremium", "bookServiceMargin", "bookCompanyPremium", "bookFENZLevy", "bookInvoiceGST", "bookInvoicePremium", "expiringUnderwriterPremium", "expiringServiceMargin", "expiringCompanyPremium", "expiringFENZLevy", "expiringInvoiceGST", "expiringInvoicePremium", "claimsAdjustment", "expiringGapToBook", "fAPGapToBook", "activeRenewalMultiplier", "inflightRenewalMultiplier", "packageDiscount", "renewalBookCompanyPremium", "renewalBookFENZLevy", "renewalBookGapToBook", "renewalBookInvoiceGST", "renewalBookInvoicePremium", "renewalBookServiceMargin", "renewalBookUnderwriterPremium", "serviceMarginAdjustment", "underwriterPremiumAdjustment", "brokerageAmount", "brokerageGST", "brokerageRate", "companyPremium", "fACompanyPremium", "fAFENZLevy", "fAInvoiceGST", "fAInvoicePremium", "fAServiceMargin", "fAUnderwriterPremium", "fENZLevy", "insurerFENZLevy", "insurerGST", "insurerNetPremium", "insurerTotal", "invoiceGST", "invoicePremium", "referralPartnerAmount", "referralPartnerCommissionRate", "referralPartnerGST", "serviceMargin", "underwriterCommissionAmount", "underwriterCommissionGST", "underwriterCommissionRate", "underwriterPremium", "standardExcess" ],
+  "data" : {
+    "vehicleDetails" : {
+      "displayName" : "Vehicle Details",
+      "type" : "VehicleDetails",
+      "scope" : "P"
+    },
+    "insurerShortName" : {
+      "displayName" : "Insurer Short Name",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "aggregatedAdditionalTerms" : {
+      "displayName" : "Aggregated Additional Terms",
+      "type" : "AggregatedAdditionalTerms",
+      "scope" : "P"
+    },
+    "bespokeTerms" : {
+      "displayName" : "Bespoke Terms",
+      "type" : "CustomCoverageTerm*",
+      "scope" : "P"
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "extend" : "AbstractFullCoverComprehensive",
+  "abstract" : false,
+  "displayName" : "Full Cover",
+  "coverageTerms" : [ "AccessoriesLimit?", "AlternativeTransportLimit?", "BodilyInjuryLimit?", "CleaningValetCostsLimit?", "CompletionOfJourneyCostsLimit?", "CourtesyVehicleLimit?", "DeathByAccidentLimit?", "DieselExhaustFluidLimit?", "DisablementLimit?", "EmergencyAccomodationLimit?", "EmergencyRepairsLimit?", "ExcessProtectionLimit?", "HiredVehiclesLimit?", "InabilityToDriveLimit?", "InvalidationLimit?", "KeysLocksLimit?", "LeasedVehicleLimit?", "MedicalExpensesLimit?", "NewReplacementVehicleLimit?", "PartsAndEquipmentLimit?", "PartsObtainedOverseasLimit?", "PropertyDamageLimit?", "RegistrationAndRoadUserChargesLimit?", "ReplacementAndAdditionalVehiclesLimit?", "RoadClearingCostsLimit?", "TrailersLimit?", "TraumaCoverLimit?", "WindowsLimit?" ],
+  "contents" : [ "OptionalTargaTour?" ]
+}

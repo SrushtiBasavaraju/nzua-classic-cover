@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Completion of Journey Costs",
+  "options" : {
+    "pc_completionOfJourneyCostsLimit" : {
+      "displayName" : "Limit $7,500 all events in policy period",
+      "value" : 7500,
+      "tag" : "Limit $7,500 all events in policy period",
+      "displayHints" : {
+        "displayName" : "Limit $7,500 all events in policy period",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

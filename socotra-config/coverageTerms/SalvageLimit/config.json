@@ -1,0 +1,24 @@
+{
+  "type" : "limit",
+  "displayName" : "Salvage",
+  "options" : {
+    "cc_salvageLimit" : {
+      "displayName" : "(Classic) First Rights to Salvage - Included please refer to policy wording",
+      "value" : 0,
+      "tag" : "(Classic) First Rights to Salvage - Included please refer to policy wording",
+      "displayHints" : {
+        "displayName" : "(Classic) First Rights to Salvage - Included please refer to policy wording",
+        "displayOrder" : -1
+      }
+    },
+    "motorcycle_salvageLimit" : {
+      "displayName" : "(Motorcycle) First Rights to Salvage - Included please refer to policy wording",
+      "value" : 0,
+      "tag" : "(Motorcycle) First Rights to Salvage - Included please refer to policy wording",
+      "displayHints" : {
+        "displayName" : "(Motorcycle) First Rights to Salvage - Included please refer to policy wording",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

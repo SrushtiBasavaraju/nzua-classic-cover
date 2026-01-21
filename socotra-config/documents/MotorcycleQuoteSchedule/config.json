@@ -1,0 +1,15 @@
+{
+  "displayName" : "Motorcycle Quote Schedule",
+  "scope" : "policy",
+  "format" : "pdf",
+  "rendering" : "dynamic",
+  "selectionTimeBasis" : "currentTime",
+  "trigger" : "underwritten",
+  "margin" : {
+    "top" : 0.1,
+    "bottom" : 0.1,
+    "left" : 0.1,
+    "right" : 0.1
+  },
+  "customFonts" : [ "arialblack", "montserrat", "montserratbold", "montserratblack", "opensans" ]
+}

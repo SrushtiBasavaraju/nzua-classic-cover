@@ -1,0 +1,5 @@
+{
+  "abstract" : false,
+  "displayName" : "Motorcycle Off Road Cover",
+  "coverageTerms" : [ "PartsAvailabilityLimit?", "AccessoriesLimit?", "ForestRuralFiresLimit?", "VehicleSparePartsLimit?", "TrailersLimit?", "SalvageLimit?" ]
+}

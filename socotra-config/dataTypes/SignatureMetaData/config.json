@@ -1,0 +1,42 @@
+{
+  "displayName" : "Signature MetaData",
+  "abstract" : false,
+  "data" : {
+    "signatureType" : {
+      "displayName" : "Signature Type",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "sign", "type" ]
+    },
+    "signatureValue" : {
+      "displayName" : "Signature Value",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "signatureIpAddress" : {
+      "displayName" : "Signature IP Address",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "signatureDeviceId" : {
+      "displayName" : "Signature Device ID",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "signatureLocation" : {
+      "displayName" : "Signature Location",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "signatureTimestamp" : {
+      "displayName" : "Signature Timestamp",
+      "type" : "datetime",
+      "scope" : "P"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type" : "limit",
+  "displayName" : "Personal Injury",
+  "options" : {
+    "cc_personalInjuryLimit" : {
+      "displayName" : "(Classic) $5,000 per person, $15,000 any one event",
+      "value" : 15000,
+      "tag" : "(Classic) $5,000 per person, $15,000 any one event",
+      "displayHints" : {
+        "displayName" : "(Classic) $5,000 per person, $15,000 any one event",
+        "displayOrder" : -1
+      }
+    },
+    "motorcycle_personalInjuryLimit" : {
+      "displayName" : "(Motorcycle) $5,000 per person, $15,000 any one event",
+      "value" : 15000,
+      "tag" : "(Motorcycle) $5,000 per person, $15,000 any one event",
+      "displayHints" : {
+        "displayName" : "(Motorcycle) $5,000 per person, $15,000 any one event",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

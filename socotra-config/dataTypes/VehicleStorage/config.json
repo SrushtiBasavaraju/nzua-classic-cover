@@ -1,0 +1,57 @@
+{
+  "displayName" : "Vehicle Storage",
+  "abstract" : false,
+  "data" : {
+    "riskAddressLine1" : {
+      "displayName" : "(Garaged) Address Line 1",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "Not Indicated",
+      "maxLength" : 20000
+    },
+    "riskAddressLine2" : {
+      "displayName" : "(Garaged) Address Line 2",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "riskAddressSuburb" : {
+      "displayName" : "(Garaged Address) Suburb",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "riskAddressCity" : {
+      "displayName" : "(Garaged Address) City",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "riskAddressPostcode" : {
+      "displayName" : "(Garaged Address) Postcode",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "vehicleStorage" : {
+      "displayName" : "Vehicle Storage",
+      "type" : "string+",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Locked Garage", "Locked Trailer on Property", "Driveway / Carport", "Street", "Other - Please Specify" ]
+    },
+    "vehicleStorageOther" : {
+      "displayName" : "Vehicle Storage - Other",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "N/A",
+      "maxLength" : 20000
+    },
+    "storageSameAsAccountHolder" : {
+      "displayName" : "Storage same as account holder?",
+      "type" : "boolean",
+      "scope" : "P",
+      "defaultValue" : "true"
+    }
+  }
+}

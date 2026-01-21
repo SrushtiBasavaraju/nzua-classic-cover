@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Road Clearing Costs",
+  "options" : {
+    "pc_roadClearingCostsLimit" : {
+      "displayName" : "Reasonable Costs",
+      "value" : 0,
+      "tag" : "Limit - Reasonable Costs",
+      "displayHints" : {
+        "displayName" : "Reasonable Costs",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

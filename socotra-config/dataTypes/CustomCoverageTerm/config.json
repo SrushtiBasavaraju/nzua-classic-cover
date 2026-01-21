@@ -1,0 +1,43 @@
+{
+  "displayName" : "Custom Coverage Term",
+  "abstract" : false,
+  "data" : {
+    "termTitle" : {
+      "displayName" : "Coverage Term",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "termLabel" : {
+      "displayName" : "Term Label",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "termTag" : {
+      "displayName" : "Terms",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "termNotes" : {
+      "displayName" : "Notes",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "termType" : {
+      "displayName" : "Type",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Standard", "Additional", "Bespoke", "Conditional" ]
+    },
+    "isEnabled" : {
+      "displayName" : "Is Enabled",
+      "type" : "boolean",
+      "scope" : "P",
+      "defaultValue" : "true"
+    }
+  }
+}

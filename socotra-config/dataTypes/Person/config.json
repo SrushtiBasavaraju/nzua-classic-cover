@@ -1,0 +1,35 @@
+{
+  "displayName" : "Person",
+  "abstract" : true,
+  "data" : {
+    "firstName" : {
+      "displayName" : "First Name",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "middleName" : {
+      "displayName" : "Middle Name",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "dateOfBirth" : {
+      "displayName" : "Date of Birth",
+      "type" : "date",
+      "scope" : "P"
+    },
+    "title" : {
+      "displayName" : "Title",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "surname" : {
+      "displayName" : "Surname",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "displayName" : "Named Driver Details",
+  "abstract" : false,
+  "data" : {
+    "vehicleDriverMainFlag" : {
+      "displayName" : "(Driver) Main Driver Flag",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleDriverFirstName" : {
+      "displayName" : "(Driver) First Name",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "vehicleDriverLastName" : {
+      "displayName" : "(Driver) Last Name",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "vehicleDriverDOB" : {
+      "displayName" : "(Driver) Date of Birth",
+      "type" : "date",
+      "scope" : "P"
+    },
+    "vehicleDriverAge" : {
+      "displayName" : "(Driver) Age",
+      "type" : "int?",
+      "scope" : "P"
+    },
+    "vehicleDriverLicenceType" : {
+      "displayName" : "(Driver) Licence Type",
+      "type" : "string+",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Full", "Restricted", "Learners", "International" ]
+    },
+    "vehicleDriverCountry" : {
+      "displayName" : "Country",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "vehicleDriverLicenceClass" : {
+      "displayName" : "(Driver) Licence Class",
+      "type" : "string+",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Car Licence", "Medium rigid vehicle licence", "Medium combination vehicle licence", "Heavy rigid vehicle licence", "Heavy combination vehicle licence", "Motorcycle licence" ]
+    },
+    "vehicleDriverLicenceYear" : {
+      "displayName" : "(Driver) Licence Year Issued",
+      "type" : "int",
+      "scope" : "P"
+    }
+  }
+}

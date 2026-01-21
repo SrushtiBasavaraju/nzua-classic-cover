@@ -1,0 +1,73 @@
+{
+  "columns" : {
+    "insurerShortCode" : {
+      "dataType" : "string",
+      "isKey" : true
+    },
+    "insurerName" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerTradingName" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerNZBN" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerDateOfIncorporation" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerStrengthProvider" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerStrength" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerStrengthDescription" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerStrengthRatingDescription" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerAddr1" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerAddr2" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerAddrSuburb" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerAddrRegion" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerAddrPostcode" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerContactPersion" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerContactNum" : {
+      "dataType" : "string",
+      "isKey" : false
+    },
+    "insurerContactEmail" : {
+      "dataType" : "string",
+      "isKey" : false
+    }
+  },
+  "selectionTimeBasis" : "currentTime"
+}

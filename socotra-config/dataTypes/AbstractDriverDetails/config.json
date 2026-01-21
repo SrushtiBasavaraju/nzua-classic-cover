@@ -1,0 +1,47 @@
+{
+  "displayName" : "Event Driver Details",
+  "abstract" : true,
+  "data" : {
+    "driverFirstName" : {
+      "displayName" : "(Driver) First Name",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "driverLastName" : {
+      "displayName" : "(Driver) Last Name",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "driverDOB" : {
+      "displayName" : "(Driver) Date of Birth",
+      "type" : "date",
+      "scope" : "P"
+    },
+    "driverAge" : {
+      "displayName" : "(Driver) Age",
+      "type" : "int",
+      "scope" : "P"
+    },
+    "driverLicenceType" : {
+      "displayName" : "(Driver) Licence Type",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Full", "Restricted", "Learners" ]
+    },
+    "driverLicenceClass" : {
+      "displayName" : "(Driver) Licence Class",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Car Licence", "Medium rigid vehicle licence", "Medium combination vehicle licence", "Heavy rigid vehicle licence", "Heavy combination vehicle licence", "Motorcycle licence" ]
+    },
+    "driverLicenceYear" : {
+      "displayName" : "(Driver) Licence Year Issued",
+      "type" : "int",
+      "scope" : "P"
+    }
+  }
+}

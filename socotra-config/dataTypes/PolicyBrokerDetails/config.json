@@ -1,0 +1,36 @@
+{
+  "displayName" : "(Policy) Broker Association",
+  "abstract" : false,
+  "data" : {
+    "branchCode" : {
+      "displayName" : "Broker Branch Code",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "branchName" : {
+      "displayName" : "Broker Branch Name",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "brokerType" : {
+      "displayName" : "Broker Type",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Net", "Gross" ]
+    },
+    "brokerageRate" : {
+      "displayName" : "Brokerage Rate",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    },
+    "creditTerms" : {
+      "displayName" : "Credit Terms",
+      "type" : "int?",
+      "scope" : "P"
+    }
+  }
+}

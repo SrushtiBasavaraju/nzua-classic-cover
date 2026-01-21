@@ -1,0 +1,42 @@
+{
+  "displayName" : "Override Details",
+  "abstract" : false,
+  "data" : {
+    "fAUnderwriterPremium" : {
+      "displayName" : "Underwriter Premium",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    },
+    "fAServiceMargin" : {
+      "displayName" : "Service Margin",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    },
+    "fACompanyPremium" : {
+      "displayName" : "Company Premium",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    },
+    "fAFENZLevy" : {
+      "displayName" : "FENZ Levy",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    },
+    "fAInvoiceGST" : {
+      "displayName" : "Invoice GST",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    },
+    "fAInvoicePremium" : {
+      "displayName" : "Invoice Premium",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    }
+  }
+}

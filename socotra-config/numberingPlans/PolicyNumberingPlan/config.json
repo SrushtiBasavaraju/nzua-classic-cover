@@ -1,0 +1,6 @@
+{
+  "initialCoreNumber" : "00000001",
+  "format" : "\\P\\C########",
+  "copyFromQuote" : false,
+  "termNumberFormat" : "{policyNumber}-{termNumber}"
+}

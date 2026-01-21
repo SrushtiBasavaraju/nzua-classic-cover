@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Depreciation or Loss of Originality",
+  "options" : {
+    "mt_depreciationOrLossOfOriginalityLimit" : {
+      "displayName" : "Limit - Reasonable Cost of Repair",
+      "value" : 0,
+      "tag" : "Limit - Reasonable Cost of Repair",
+      "displayHints" : {
+        "displayName" : "Limit - Reasonable Cost of Repair",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

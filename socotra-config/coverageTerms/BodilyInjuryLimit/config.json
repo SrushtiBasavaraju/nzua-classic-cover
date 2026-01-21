@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Bodily Injury",
+  "options" : {
+    "pc_bodilyInjuryLimit" : {
+      "displayName" : "Limit $1,000,000 for any event, nil excess where Full Cover is selected",
+      "value" : 1000000,
+      "tag" : "Limit $1,000,000 for any event, nil excess where Full Cover is selected",
+      "displayHints" : {
+        "displayName" : "Limit $1,000,000 for any event, nil excess where Full Cover is selected",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

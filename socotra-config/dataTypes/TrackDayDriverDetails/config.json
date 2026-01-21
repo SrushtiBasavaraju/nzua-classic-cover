@@ -1,0 +1,12 @@
+{
+  "displayName" : "Event Driver Details",
+  "abstract" : false,
+  "extend" : "AbstractDriverDetails",
+  "data" : {
+    "driverTrainingProgramDetails" : {
+      "displayName" : "Driver Training Program Details",
+      "type" : "DriverTrainingProgramDetails",
+      "scope" : "P"
+    }
+  }
+}

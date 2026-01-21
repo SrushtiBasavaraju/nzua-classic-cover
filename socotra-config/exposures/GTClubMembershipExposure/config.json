@@ -1,0 +1,28 @@
+{
+  "abstract" : false,
+  "displayName" : "GT Club Membership Exposure",
+  "data" : {
+    "bespokeTerms" : {
+      "displayName" : "Bespoke Terms",
+      "type" : "CustomCoverageTerm*",
+      "scope" : "P"
+    },
+    "gTClubMembershipNumber" : {
+      "displayName" : "GT Club Membership Number",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "gTClubMembershipExpiration" : {
+      "displayName" : "GT Club Membership Expiration Date",
+      "type" : "date?",
+      "scope" : "P"
+    },
+    "gTClubMembershipVehiclesCovered" : {
+      "displayName" : "GT Club Membership Vehicle(s) Covered",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

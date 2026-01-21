@@ -1,0 +1,24 @@
+{
+  "displayName" : "Accessories Optional Extension Details",
+  "abstract" : false,
+  "data" : {
+    "accessoriesSumInsured" : {
+      "displayName" : "Accessories Sum Insured",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    },
+    "accessoriesDetails" : {
+      "displayName" : "Accessories Details",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "accessoriesAssociatedVehicles" : {
+      "displayName" : "Associated Vehicles",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

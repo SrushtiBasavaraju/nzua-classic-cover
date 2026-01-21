@@ -1,0 +1,23 @@
+{
+  "displayName" : "Event Driver Details",
+  "abstract" : false,
+  "extend" : "AbstractDriverDetails",
+  "data" : {
+    "driverTrainingProgramDetails" : {
+      "displayName" : "Driver Training Program Details",
+      "type" : "DriverTrainingProgramDetails",
+      "scope" : "P"
+    },
+    "driverTargaExperience" : {
+      "displayName" : "Driver Previous Targa, Targa Tour or Rally experience",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "driverTargaExperienceDetails" : {
+      "displayName" : "Driver Previous Targa, Targa Tour or Rally experience - Details",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

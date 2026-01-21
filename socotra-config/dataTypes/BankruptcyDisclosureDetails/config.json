@@ -1,0 +1,17 @@
+{
+  "displayName" : "Bankruptcy Disclosure Details",
+  "abstract" : false,
+  "data" : {
+    "policyDisclosureBankruptcyDate" : {
+      "displayName" : "Bankruptcy Date",
+      "type" : "date?",
+      "scope" : "P"
+    },
+    "policyDisclosureBankruptcyDetails" : {
+      "displayName" : "Bankruptcy Details",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

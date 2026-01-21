@@ -1,0 +1,30 @@
+{
+  "displayName" : "Co-Policy Holder",
+  "abstract" : false,
+  "data" : {
+    "holderFirstName" : {
+      "displayName" : "First Name",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "holderMiddleName" : {
+      "displayName" : "Middle Name",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "holderLastName" : {
+      "displayName" : "Last Name",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "holderLocator" : {
+      "displayName" : "Holder Locator ID",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

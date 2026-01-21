@@ -1,0 +1,9 @@
+{
+  "displayName" : "Roadside Assistance Policy Wording",
+  "scope" : "policy",
+  "format" : "pdf",
+  "rendering" : "prerendered",
+  "selectionTimeBasis" : "currentTime",
+  "trigger" : "issued",
+  "pageSize" : "A4"
+}

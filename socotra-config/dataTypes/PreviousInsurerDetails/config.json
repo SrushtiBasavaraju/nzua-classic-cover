@@ -1,0 +1,19 @@
+{
+  "displayName" : "Previous Insurer Details",
+  "abstract" : false,
+  "data" : {
+    "policyHolderPreviousInsurer" : {
+      "displayName" : "Previous Insurer",
+      "type" : "string*",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "AA Insurance", "AMI", "AMP", "Ando", "ANZ", "ASB", "BNZ", "Club Auto", "Cove", "FMG Insurance", "Kiwibank", "NAC Car Insurance", "NZI", "Protecta", "Provident Insurance", "STAR", "State", "Swann", "The Cooperative Bank", "The Warehouse", "Tower", "Trademe Insurance", "Vero", "Westpac", "Zurich", "Other - Please specify" ]
+    },
+    "policyHolderPreviousInsurerOther" : {
+      "displayName" : "Previous Insurer - Other",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

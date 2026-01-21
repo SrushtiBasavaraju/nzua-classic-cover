@@ -1,0 +1,21 @@
+{
+  "displayName" : "Aggregated Additional Terms",
+  "abstract" : false,
+  "data" : {
+    "windscreenTerms" : {
+      "displayName" : "Windscreen - Additional Terms",
+      "type" : "CustomCoverageTerm*",
+      "scope" : "P"
+    },
+    "notGaragedTerms" : {
+      "displayName" : "Not Garaged - Additional Terms",
+      "type" : "CustomCoverageTerm*",
+      "scope" : "P"
+    },
+    "miscTerms" : {
+      "displayName" : "Miscellaneous - Additional Terms",
+      "type" : "CustomCoverageTerm*",
+      "scope" : "P"
+    }
+  }
+}

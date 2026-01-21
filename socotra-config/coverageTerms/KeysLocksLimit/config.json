@@ -1,0 +1,33 @@
+{
+  "type" : "limit",
+  "displayName" : "Keys and Locks",
+  "options" : {
+    "motorcycle_keysAndLocksLimit" : {
+      "displayName" : "(Motorcycle) Limit $1,000 for any one event in which stolen or believed to be duplicated.",
+      "value" : 1000,
+      "tag" : "Limit $1,000 for any one event in which stolen or believed to be duplicated.",
+      "displayHints" : {
+        "displayName" : "(Motorcycle) Limit $1,000 for any one event in which stolen or believed to be duplicated.",
+        "displayOrder" : -1
+      }
+    },
+    "cc_keysAndLocksLimit" : {
+      "displayName" : "(Classic) Limit $1,000 for any one event",
+      "value" : 1000,
+      "tag" : "Limit $1,000 for any one event",
+      "displayHints" : {
+        "displayName" : "(Classic) Limit $1,000 for any one event",
+        "displayOrder" : -1
+      }
+    },
+    "pc_keysAndLocksLimit" : {
+      "displayName" : "(Prestige) Limit $5,000, Excess $250",
+      "value" : 5000,
+      "tag" : "Limit $5,000, Excess $250",
+      "displayHints" : {
+        "displayName" : "(Prestige) Limit $5,000, Excess $250",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

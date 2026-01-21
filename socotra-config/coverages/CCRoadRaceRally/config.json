@@ -1,0 +1,6 @@
+{
+  "extend" : "RoadRaceRally",
+  "abstract" : false,
+  "displayName" : "Classic - Road Race Rally Cover",
+  "coverageTerms" : [ "PartsAvailabilityLimit?", "AccessoriesLimit?", "ForestRuralFiresLimit?", "VehicleSparePartsLimit?", "TrailersLimit?", "SalvageLimit?" ]
+}

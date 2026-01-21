@@ -1,0 +1,63 @@
+{
+  "displayName" : "(Account) Broker Association",
+  "abstract" : false,
+  "data" : {
+    "name" : {
+      "displayName" : "Broker Name",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "branchCode" : {
+      "displayName" : "Broker Branch Code",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "branchName" : {
+      "displayName" : "Broker Branch Name",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "startDate" : {
+      "displayName" : "Start Date",
+      "type" : "date?",
+      "scope" : "P"
+    },
+    "endDate" : {
+      "displayName" : "End Date",
+      "type" : "date?",
+      "scope" : "P"
+    },
+    "brokerEmail" : {
+      "displayName" : "Broker Email",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "brokerPhone" : {
+      "displayName" : "Broker Phone",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "brokerType" : {
+      "displayName" : "Broker Type",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Net", "Gross" ]
+    },
+    "policyHolderHoldingBroker" : {
+      "displayName" : "Are you the holding broker?",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "policyHolderBrokerLOA" : {
+      "displayName" : "Do you have a Broker Letter of Appointment?",
+      "type" : "boolean?",
+      "scope" : "P"
+    }
+  }
+}

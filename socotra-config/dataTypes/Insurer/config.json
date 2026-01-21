@@ -1,0 +1,45 @@
+{
+  "displayName" : "Insurer",
+  "abstract" : false,
+  "data" : {
+    "name" : {
+      "displayName" : "Insurer Name",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "shortCode" : {
+      "displayName" : "Insurer Short Code",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "tradingName" : {
+      "displayName" : "Trading Name",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "NZBN" : {
+      "displayName" : "NZBN (New Zealand Business Number)",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "companyIncDate" : {
+      "displayName" : "Date of Incorporation",
+      "type" : "date?",
+      "scope" : "P"
+    },
+    "FSRProvider" : {
+      "displayName" : "Financial Strength Rating Providers",
+      "type" : "InsurerFSR*",
+      "scope" : "P"
+    },
+    "contactInformation" : {
+      "displayName" : "Contact Information",
+      "type" : "ContactInformation",
+      "scope" : "P"
+    }
+  }
+}

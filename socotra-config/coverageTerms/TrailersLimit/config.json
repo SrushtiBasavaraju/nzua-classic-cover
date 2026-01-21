@@ -1,0 +1,33 @@
+{
+  "type" : "limit",
+  "displayName" : "Trailers",
+  "options" : {
+    "cc_trailersLimit" : {
+      "displayName" : "(Classic) Limit $5,000 for any one event. Excess $100 each and every claim",
+      "value" : 5000,
+      "tag" : "Limit $5,000 for any one event. Excess $100 each and every claim",
+      "displayHints" : {
+        "displayName" : "(Classic) Limit $5,000 for any one event. Excess $100 each and every claim",
+        "displayOrder" : -1
+      }
+    },
+    "pc_trailersLimit" : {
+      "displayName" : "(Prestige) Limit $5,000 in policy period, Excess $100",
+      "value" : 5000,
+      "tag" : "Limit $5,000 in policy period, Excess $100",
+      "displayHints" : {
+        "displayName" : "(Prestige) Limit $5,000 in policy period, Excess $100",
+        "displayOrder" : -1
+      }
+    },
+    "motorcycle_trailersLimit" : {
+      "displayName" : "(Motorcycle) Limit $5,000 for any one event. Excess $100 each and every claim",
+      "value" : 5000,
+      "tag" : "Limit $5,000 for any one event. Excess $100 each and every claim",
+      "displayHints" : {
+        "displayName" : "(Motorcycle) Limit $5,000 for any one event. Excess $100 each and every claim",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

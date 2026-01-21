@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Protection Against Uninsured Drivers",
+  "options" : {
+    "pc_protectionAgainstUninsuredDriversLimit" : {
+      "displayName" : "Limit $3,000",
+      "value" : 3000,
+      "tag" : "Limit $3,000",
+      "displayHints" : {
+        "displayName" : "Limit $3,000",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

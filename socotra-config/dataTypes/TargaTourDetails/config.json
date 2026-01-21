@@ -1,0 +1,45 @@
+{
+  "displayName" : "Targa Tour Details",
+  "abstract" : false,
+  "data" : {
+    "targaTourEventName" : {
+      "displayName" : "Event Name/Location",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "targaTourEventDate" : {
+      "displayName" : "Event Date",
+      "type" : "date",
+      "scope" : "P"
+    },
+    "targaTourEventWebsiteURL" : {
+      "displayName" : "Event Website",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "targaTourEventGroup" : {
+      "displayName" : "Targa Tour Event Group",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Slow - up to 130kmph", "Fast - up to 160kmph" ]
+    },
+    "eventDriverDetails" : {
+      "displayName" : "Event Driver Details",
+      "type" : "TargaTourDriverDetails",
+      "scope" : "P"
+    },
+    "driverTargaCoDriver" : {
+      "displayName" : "Co-Driver Participation",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "coDriverDetails" : {
+      "displayName" : "Event Driver Details",
+      "type" : "TargaTourCoDriverDetails",
+      "scope" : "P"
+    }
+  }
+}

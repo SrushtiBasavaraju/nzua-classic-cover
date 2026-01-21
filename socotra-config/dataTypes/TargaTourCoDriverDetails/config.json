@@ -1,0 +1,23 @@
+{
+  "displayName" : "Co-Driver Details",
+  "abstract" : false,
+  "extend" : "AbstractDriverDetails",
+  "data" : {
+    "driverTrainingProgramDetails" : {
+      "displayName" : "Co-Driver Training Program Details",
+      "type" : "DriverTrainingProgramDetails",
+      "scope" : "P"
+    },
+    "driverPrevCoDriverExperience" : {
+      "displayName" : "Previous Co Driver Experience",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "driverPrevCoDriverExperienceDetails" : {
+      "displayName" : "Previous Co Driver Experience Details",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

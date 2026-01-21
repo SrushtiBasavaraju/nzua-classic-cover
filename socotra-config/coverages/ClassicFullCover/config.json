@@ -1,0 +1,7 @@
+{
+  "extend" : "AbstractFullCoverComprehensive",
+  "abstract" : false,
+  "displayName" : "Full Comprehensive Cover",
+  "coverageTerms" : [ "PartsAvailabilityLimit?", "AccessoriesLimit?", "ForestRuralFiresLimit?", "VehicleSparePartsLimit?", "TrailersLimit?", "VehicleChangeLimit?", "CleaningValetCostsLimit?", "KeysLocksLimit?", "EmergencyCostsLimit?", "NewCarOptionLimit?", "PersonalInjuryLimit?", "SalvageLimit?", "GlassExtensionLimit?" ],
+  "contents" : [ "OptionalTargaTour?", "OptionalLimitedBusinessUse?" ]
+}

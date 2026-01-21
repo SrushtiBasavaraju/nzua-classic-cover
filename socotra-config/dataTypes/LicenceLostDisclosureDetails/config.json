@@ -1,0 +1,30 @@
+{
+  "displayName" : "Lost License Disclosure Details",
+  "abstract" : false,
+  "data" : {
+    "policyDisclosureLostLicenceDate" : {
+      "displayName" : "Date of Suspension",
+      "type" : "date?",
+      "scope" : "P"
+    },
+    "policyDisclosureLostLicenceSuspensionPeriod" : {
+      "displayName" : "Period of Suspension",
+      "type" : "string*",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "28 days", "3 months", "6 months", "12 months", "Indefinite", "Other - Please specify" ]
+    },
+    "policyDisclosureLostLicenceSuspensionPeriodOther" : {
+      "displayName" : "Period of Suspension - Other",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "policyDisclosureLostLicenceSuspensionReason" : {
+      "displayName" : "Reason for Suspension",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

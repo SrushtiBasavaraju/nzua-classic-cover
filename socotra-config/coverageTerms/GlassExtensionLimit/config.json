@@ -1,0 +1,24 @@
+{
+  "type" : "limit",
+  "displayName" : "Glass Extension",
+  "options" : {
+    "motorcycle_glassExtensionLimit" : {
+      "displayName" : "(Motorcycle) Included, no excess - please refer to policy wording",
+      "value" : 0,
+      "tag" : "(Motorcycle) Included, no excess - please refer to policy wording",
+      "displayHints" : {
+        "displayName" : "(Motorcycle) Included, no excess - please refer to policy wording",
+        "displayOrder" : -1
+      }
+    },
+    "cc_glassExtensionLimit" : {
+      "displayName" : "(Classic) Included, no excess - please refer to policy wording",
+      "value" : 0,
+      "tag" : "(Classic) Included, no excess - please refer to policy wording",
+      "displayHints" : {
+        "displayName" : "(Classic) Included, no excess - please refer to policy wording",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

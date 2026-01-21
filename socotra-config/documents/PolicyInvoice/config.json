@@ -1,0 +1,9 @@
+{
+  "displayName" : "Policy Invoice",
+  "scope" : "invoice",
+  "format" : "pdf",
+  "rendering" : "dynamic",
+  "selectionTimeBasis" : "currentTime",
+  "trigger" : "generated",
+  "customFonts" : [ "montserrat", "montserratbold", "montserratblack", "opensans", "arialblack" ]
+}

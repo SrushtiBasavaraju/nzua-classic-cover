@@ -1,0 +1,12 @@
+{
+  "abstract" : false,
+  "displayName" : "Kart Cover",
+  "coverageTerms" : [ "PartsAvailabilityLimit?", "AccessoriesLimit?", "ForestRuralFiresLimit?", "VehicleSparePartsLimit?", "TrailersLimit?", "SalvageLimit?" ],
+  "data" : {
+    "kartDetails" : {
+      "displayName" : "Kart Details",
+      "type" : "KartDetails",
+      "scope" : "P"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "type" : "limit",
+  "displayName" : "Cleaning - Valet Costs",
+  "options" : {
+    "motorcycle_cleaningValetCostsLimit" : {
+      "displayName" : "(Motorcycle) Limit $250",
+      "value" : 250,
+      "tag" : "Limit $250",
+      "displayHints" : {
+        "displayName" : "(Motorcycle) Limit $250",
+        "displayOrder" : -1
+      }
+    },
+    "pc_cleaningValetCosts" : {
+      "displayName" : "(Prestige) Limit $500, nil excess",
+      "value" : 500,
+      "tag" : "Limit $500, nil excess",
+      "displayHints" : {
+        "displayName" : "(Prestige) Limit $500, nil excess",
+        "displayOrder" : -1
+      }
+    },
+    "cc_cleaningValetCostsLimit" : {
+      "displayName" : "(Classic) Limit $250",
+      "value" : 250,
+      "tag" : "Limit $250",
+      "displayHints" : {
+        "displayName" : "(Classic) Limit $250",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

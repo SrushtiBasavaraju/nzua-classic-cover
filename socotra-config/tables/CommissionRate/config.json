@@ -1,0 +1,17 @@
+{
+  "columns" : {
+    "key" : {
+      "dataType" : "string",
+      "isKey" : true
+    },
+    "value" : {
+      "dataType" : "decimal",
+      "isKey" : false
+    },
+    "crediTerm" : {
+      "dataType" : "decimal",
+      "isKey" : false
+    }
+  },
+  "selectionTimeBasis" : "currentTime"
+}

@@ -1,0 +1,5 @@
+{
+  "abstract" : false,
+  "displayName" : "Transit Insurance",
+  "coverageTerms" : [ "DepreciationOrLossOfOriginalityLimit?", "BrandsClauseLimit?", "ExpeditingExpensesClauseLimit?", "RemovalOfDebrisLimit?" ]
+}

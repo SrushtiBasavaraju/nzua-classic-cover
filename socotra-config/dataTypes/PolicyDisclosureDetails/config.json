@@ -1,0 +1,79 @@
+{
+  "displayName" : "Policy Disclosure Details",
+  "abstract" : false,
+  "data" : {
+    "policyDisclosureLostLicence" : {
+      "displayName" : "lost their licence in the past 7 years?",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "policyLostLicenceDisclosureDetails" : {
+      "displayName" : "Lost License Disclosure Details",
+      "type" : "LicenceLostDisclosureDetails*",
+      "scope" : "P"
+    },
+    "policyDisclosureCriminalConviction" : {
+      "displayName" : "have any criminal convictions? (not covered by the Criminal Records (Clean Slate) Act 2004)",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "policyCriminalConviectionDisclosureDetails" : {
+      "displayName" : "Criminal Conviction Disclosure Details",
+      "type" : "CriminalConvictionDisclosureDetails*",
+      "scope" : "P"
+    },
+    "policyDisclosurePendingProsecution" : {
+      "displayName" : "currently have any prosecution pending for either a criminal or driving offence?",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "policyDisclosurePendingProsecutionDetails" : {
+      "displayName" : "Pending prosecution details",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "policyDisclosureInsuranceHistory" : {
+      "displayName" : "ever had insurance declined, cancelled been refused renewal or had any special conditions imposed?",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "policyDisclosureInsuranceHistoryDetails" : {
+      "displayName" : "Insurance Cancelled / Declined / Special Terms Details",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "policyDisclosureBankruptcy" : {
+      "displayName" : "ever had been declared bankrupt?",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "policyBankruptcyDisclosureDetails" : {
+      "displayName" : "Bankruptcy Disclosure Details",
+      "type" : "BankruptcyDisclosureDetails*",
+      "scope" : "P"
+    },
+    "policyDisclosureDeclinedClaim" : {
+      "displayName" : "ever had a claim declined?",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "policyDisclosureDeclinedClaimDetails" : {
+      "displayName" : "Declined claim details",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "policyDisclosureClaimsFlag" : {
+      "displayName" : "had any motor vehicle accidents, damage or theft in the last five years (whether a claim was made or not)?",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "claimsDisclosureDetails" : {
+      "displayName" : "Previous Claims Disclosures",
+      "type" : "PolicyClaimsDisclosureDetails*",
+      "scope" : "P"
+    }
+  }
+}

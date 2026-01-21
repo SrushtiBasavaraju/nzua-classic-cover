@@ -1,0 +1,138 @@
+{
+  "abstract" : false,
+  "displayName" : "Trailer Exposure",
+  "charges" : [ "bookUnderwriterPremium", "bookServiceMargin", "bookCompanyPremium", "bookFENZLevy", "bookInvoiceGST", "bookInvoicePremium", "expiringUnderwriterPremium", "expiringServiceMargin", "expiringCompanyPremium", "expiringFENZLevy", "expiringInvoiceGST", "expiringInvoicePremium", "claimsAdjustment", "expiringGapToBook", "fAPGapToBook", "activeRenewalMultiplier", "inflightRenewalMultiplier", "packageDiscount", "renewalBookCompanyPremium", "renewalBookFENZLevy", "renewalBookGapToBook", "renewalBookInvoiceGST", "renewalBookInvoicePremium", "renewalBookServiceMargin", "renewalBookUnderwriterPremium", "serviceMarginAdjustment", "underwriterPremiumAdjustment", "brokerageAmount", "brokerageGST", "brokerageRate", "companyPremium", "fACompanyPremium", "fAFENZLevy", "fAInvoiceGST", "fAInvoicePremium", "fAServiceMargin", "fAUnderwriterPremium", "fENZLevy", "insurerFENZLevy", "insurerGST", "insurerNetPremium", "insurerTotal", "invoiceGST", "invoicePremium", "referralPartnerAmount", "referralPartnerCommissionRate", "referralPartnerGST", "serviceMargin", "underwriterCommissionAmount", "underwriterCommissionGST", "underwriterCommissionRate", "underwriterPremium", "standardExcess" ],
+  "data" : {
+    "vehicleClassification" : {
+      "displayName" : "Vehicle Classification",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "VVC", "HRC", "C1", "C2", "C3", "C4", "MOD", "CLS_TRK", "MD_TRK", "MCC", "EXO", "PRS", "ACO", "MOD_MDN", "MCCM", "MCM", "KART", "TRL", "SPA", "ACC" ]
+    },
+    "vehicleInterestedParties" : {
+      "displayName" : "Interested Parties",
+      "type" : "string*",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Access Finance", "Ahura Imports Ltd", "Alphera Finance", "ANZA Finance", "Aotea Finance", "Aotearoa Credit Union", "ASB Bank", "Asset Finance", "Auto Finance Direct", "Auto Funds Ltd", "Avanti Finance Ltd", "Basecorp Finance", "Baywide Credit Union", "Better Finance", "BMW Finance", "Botany Finance", "Branded Financial Services", "Bridge Rent to Buy Cars Ltd", "Broadlands Finance Ltd", "Car Finance Ltd", "Car Finance.co.nz", "Central Finance", "Central Finance Limited", "CFS Money", "Champion Finance Ltd", "Community Financial Services", "Credit House Finance Ltd", "Credit Union Baywide", "Credit Union Baywide T/A NZCU South", "Credit Union Manukau", "Crester Credit Co Ltd", "Daimler Chrysler", "Dealer Finance", "Discount Finance", "Dolbak Finance", "Dorchester Finance Ltd", "Double Ten Finance", "DTR New Lynn", "East Bay Finance", "EFCO Ltd", "Embassy Finance", "European Financial Services Limited", "Fair City Finance Ltd", "Falcon Advances", "Family Finance", "Fico Finance", "Finance 4 U Ltd", "Finance Direct", "Finance Holdings", "Finance Now", "Financial Holdings Ltd", "First Credit Union", "Fisher & Paykel Credit Union", "Future Finance Limited", "GE Money", "Geneva Finance", "Global Finance", "Go Car Finance", "Gold Band Finance", "Harnet & Milne", "Heartland Bank Ltd", "Holden Finance", "I Finance", "IFinance Cars and Loans Ltd", "Instant Finance - Dunedin", "Instant Finance - Lower Hutt", "Instant Finance Auckland City", "Instant Finance Christchurch", "Instant Finance Columbo Sreet Christchurch", "Instant Finance Hamilton", "Instant Finance Henderson", "Instant Finance Kaikohe", "Instant Finance Mangere", "Instant Finance Manukau Ltd", "Instant Finance New Lynn Ltd", "Instant Finance NZ Limited", "Instant Finance Onehunga", "Instant Finance Otahuhu Ltd", "Instant Finance Panmure Ltd", "Instant Finance Rotorua", "Instant Finance Takanini Ltd", "Instant Finance Whangarei", "Jade Finance", "KG Auto Lease", "Kings Car Finance", "Kiwi Auto Finance Ltd", "Latitude Financial Services", "Limelight Financial Services Limited", "Loan Co", "Loansmart", "Mainland Finance Ltd", "Marac Finance", "Metro Finance", "Mitsubishi Motors Financial Services", "Mojo Finance (2015) Ltd", "Money Shop Henderson", "Money Shop Otahuhu", "Moneyshop Manukau Limited", "Motor Trade Finance", "Motor Trade Finance - Rickit Rd", "MTF Te Awamutu", "MUAZ Holdings Ltd", "My Finance Ltd", "Nectar NZ Ltd", "Nelson Building Society", "Nissan Finance", "Northern Capital Finance Ltd", "NZ Credit Union", "NZ Credit Union Baywide", "NZ Finance 4U Limited", "NZ Fintech Ltd", "NZCU Auckland", "NZCU Baywide trading as NZCU South", "NZCU South", "Omega Finance Ltd", "Oxford Finance", "Pacific Finance Ltd", "Pacific Loans Limited", "Panorama Finance", "Personal Finance Ltd", "Personal Loan Corporation", "Pioneer Finance", "Rothbury  Funding Ltd as Premium Funder Only", "Samoa NZ Finance Co Ltd", "Second Chance Finance Ltd", "South Canterbury Finance Auckland", "South Island Vehicle Finance", "South Pacific Loans", "Southern Finance", "Stadium Finance", "Stortford Auto Sales Ltd", "Toyota Financial Services Ltd", "Treeanne Holdings Limited", "UDC Finance Ltd", "Vehicle Sales & Finance", "We Care Finance Ltd", "West Force Credit Union", "Westpac Bank", "Yes Finance", "Other - Please Specify" ]
+    },
+    "vehicleInterestedPartiesOther" : {
+      "displayName" : "Interested Parties - Other",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "None",
+      "maxLength" : 20000
+    },
+    "trailerLocation" : {
+      "displayName" : "Trailer Location",
+      "type" : "Address",
+      "scope" : "P"
+    },
+    "trailerSumInsured" : {
+      "displayName" : "Trailer Extension Sum Insured",
+      "type" : "decimal",
+      "scope" : "P"
+    },
+    "vehicleYear" : {
+      "displayName" : "(Vehicle) Year (of Manufacture)",
+      "type" : "int",
+      "scope" : "P"
+    },
+    "vehicleRegistrationNumber" : {
+      "displayName" : "Registration Number",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "vehicleMake" : {
+      "displayName" : "Make",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "vehicleModel" : {
+      "displayName" : "Model",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "vehicleSubModel" : {
+      "displayName" : "Sub Model",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "vehicleBodyStyle" : {
+      "displayName" : "Body Style",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "vehicleType" : {
+      "displayName" : "Vehicle Type",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "vehicleReportedStolenFlag" : {
+      "displayName" : "Reported Stolen",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleCountryOfOrigin" : {
+      "displayName" : "Country of Origin",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "vehicleWeightClass" : {
+      "displayName" : "Is vehicle over 3.5 Tonne?",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "vehicleWeight" : {
+      "displayName" : "Weight",
+      "type" : "decimal?",
+      "scope" : "P"
+    },
+    "vehicleUsage" : {
+      "displayName" : "Vehicle Usage",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "underwritingDetails" : {
+      "displayName" : "Underwriting Details",
+      "type" : "UnderwritingDetails?",
+      "scope" : "P"
+    },
+    "insurerShortName" : {
+      "displayName" : "Insurer Short Name",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "aggregatedAdditionalTerms" : {
+      "displayName" : "Aggregated Additional Terms",
+      "type" : "AggregatedAdditionalTerms",
+      "scope" : "P"
+    },
+    "bespokeTerms" : {
+      "displayName" : "Bespoke Terms",
+      "type" : "CustomCoverageTerm*",
+      "scope" : "P"
+    },
+    "overrideDetails" : {
+      "displayName" : "Override Details",
+      "type" : "OverrideDetails?",
+      "scope" : "P"
+    },
+    "overrideFlag" : {
+      "displayName" : "Override Flag",
+      "type" : "boolean",
+      "scope" : "P",
+      "defaultValue" : "false"
+    }
+  }
+}

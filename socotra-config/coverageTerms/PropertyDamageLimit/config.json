@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Property Damage",
+  "options" : {
+    "pc_propertyDamage" : {
+      "displayName" : "Limit $20,000,000 for any event, nil excess where Full Cover is selected",
+      "value" : 20000000,
+      "tag" : "Limit $20,000,000 for any event, nil excess where Full Cover is selected",
+      "displayHints" : {
+        "displayName" : "Limit $20,000,000 for any event, nil excess where Full Cover is selected",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

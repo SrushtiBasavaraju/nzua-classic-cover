@@ -1,0 +1,29 @@
+{
+  "displayName" : "Marine Transit Details",
+  "abstract" : false,
+  "data" : {
+    "transitDepartingFrom" : {
+      "displayName" : "Departing From",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "transitDestination" : {
+      "displayName" : "Destination",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "transitReturnTrip" : {
+      "displayName" : "Return Trip?",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "transitVessel" : {
+      "displayName" : "Vessel",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

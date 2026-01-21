@@ -1,0 +1,36 @@
+{
+  "displayName" : "Underwriting Details",
+  "abstract" : false,
+  "data" : {
+    "claimsAdjustment" : {
+      "displayName" : "Claims Adjustment",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    },
+    "underwriterPremiumAdjustment" : {
+      "displayName" : "Underwriter Premium Adjustment",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    },
+    "packageDiscount" : {
+      "displayName" : "Package Discount",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    },
+    "serviceMarginAdjustment" : {
+      "displayName" : "Service Margin Adjustment",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    },
+    "activeRenewalMultiplier" : {
+      "displayName" : "Active Renewal Multiplier",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    }
+  }
+}

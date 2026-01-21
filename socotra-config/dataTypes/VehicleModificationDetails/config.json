@@ -1,0 +1,137 @@
+{
+  "displayName" : "Vehicle Details - Modifications",
+  "abstract" : false,
+  "data" : {
+    "vehicleModifications" : {
+      "displayName" : "Vehicle Modifications",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "vehicleModsPerformance" : {
+      "displayName" : "Performance Modifications",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModEngineReplacement" : {
+      "displayName" : "Engine replacement requiring LVV Certification",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModEngineMods" : {
+      "displayName" : "Internal Engine Modifications (Crankshaft, Camshaft(s), Pistions, Rods etc)",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModWasteGate" : {
+      "displayName" : "Combined Waste gate",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModTurbo" : {
+      "displayName" : "Aftermarket turbo or supercharger (or an OEM one not fitted as factory to this vehicle)",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModExhaust" : {
+      "displayName" : "Aftermarket Exhaust and/or Extractors",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModAirIntake" : {
+      "displayName" : "Aftermarket air intake system (including snorkels)",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModBrakeUpgrade" : {
+      "displayName" : "Brake upgrade requiring LVV Certification",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModECU" : {
+      "displayName" : "ECU replacement or reflash",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModGearboxUpgrade" : {
+      "displayName" : "Gearbox upgrade (or an OEM one not fitted as factory to this vehicle)",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModsVisual" : {
+      "displayName" : "Bodywork / Visual Modifications",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModBodywork" : {
+      "displayName" : "Aftermarket or altered body kit, splitters, spoilers, panels or doors.",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModHydraulics" : {
+      "displayName" : "Hydraulic/Pneumatic/Airbag Suspension",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModSuspension" : {
+      "displayName" : "Suspension modified (different springs, shocks or coil over units)",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModChassisAlteration" : {
+      "displayName" : "Chassis alteration requiring LVV Certification",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModCustomPaint" : {
+      "displayName" : "Aftermarket custom or specialised paint or vinyl wrapping",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModInteriorUpgrade" : {
+      "displayName" : "Aftermarket seats / interiors etc",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModMagWheels" : {
+      "displayName" : "Aftermarket (non-OEM) Mag Wheels",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModsRacing" : {
+      "displayName" : "Safety Modifications for Racing",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModRollCage" : {
+      "displayName" : "Roll Bar or Roll Cage",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModRacingHarness" : {
+      "displayName" : "Racing Harness",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModDragParachute" : {
+      "displayName" : "Drag Racing Parachute",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModsMobility" : {
+      "displayName" : "Mobility Modifications",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vehicleModWheelchairAccess" : {
+      "displayName" : "Vehicle has been modified with hand controls and/or for wheelchair access etc",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "vechicleModificationsOtherDetails" : {
+      "displayName" : "Vehicle Modifications - Other Details",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

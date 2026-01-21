@@ -1,0 +1,6 @@
+{
+  "extend" : "BaseVehicleExposure",
+  "abstract" : false,
+  "displayName" : "Classic - Vehicle Exposure",
+  "contents" : [ "ClassicFullCover?", "RestorationLaidUp?", "TPFT?", "KartCover?", "CCTPO?", "CCRoadRaceRally?", "CCDedicatedCompetitionCover?" ]
+}

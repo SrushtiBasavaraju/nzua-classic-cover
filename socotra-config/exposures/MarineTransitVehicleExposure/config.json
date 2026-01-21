@@ -1,0 +1,6 @@
+{
+  "extend" : "BaseVehicleExposure",
+  "abstract" : false,
+  "displayName" : "Marine Transit - Vehicle Exposure",
+  "contents" : [ "Transit" ]
+}

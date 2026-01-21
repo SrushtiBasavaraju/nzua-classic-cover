@@ -1,0 +1,28 @@
+{
+  "displayName" : "Referral Partner",
+  "abstract" : false,
+  "data" : {
+    "name" : {
+      "displayName" : "Referral Partner Name",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "companyName" : {
+      "displayName" : "Company Name",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "startDate" : {
+      "displayName" : "Start Date",
+      "type" : "date",
+      "scope" : "P"
+    },
+    "endDate" : {
+      "displayName" : "End Date",
+      "type" : "date",
+      "scope" : "P"
+    }
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "displayName" : "Person",
+  "abstract" : false,
+  "data" : {
+    "personSalutation" : {
+      "displayName" : "Salutation",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Mr.", "Mrs.", "Ms.", "Miss.", "Mx.", "Dr.", "Prof." ]
+    },
+    "personFirstName" : {
+      "displayName" : "First Name",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "N/A",
+      "maxLength" : 20000
+    },
+    "personMiddleName" : {
+      "displayName" : "Middle Name(s)",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "personLastName" : {
+      "displayName" : "Last Name",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "N/A",
+      "maxLength" : 20000
+    },
+    "preferredName" : {
+      "displayName" : "Preferred Name",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "personDOB" : {
+      "displayName" : "Date of Birth",
+      "type" : "date"
+    },
+    "personAge" : {
+      "displayName" : "Age",
+      "type" : "int?",
+      "scope" : "P"
+    },
+    "custAcctMgmtCustomerStatus" : {
+      "displayName" : "Customer Status",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Prospect", "Active", "Inactive", "Blacklist" ]
+    },
+    "contactInformation" : {
+      "displayName" : "Contact Information",
+      "type" : "ContactInformation",
+      "scope" : "P"
+    },
+    "customerGroup" : {
+      "displayName" : "CustomerGroup",
+      "type" : "CustomerGroup*",
+      "scope" : "P"
+    },
+    "distributionChannel" : {
+      "displayName" : "Distribution Channel",
+      "type" : "DistributionChannel",
+      "scope" : "P"
+    },
+    "custAcctMgmtIntroSource" : {
+      "displayName" : "Intro Source",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Broker", "Car Club", "Car Show / Event", "Motor Trade", "Client Referral", "Website", "Social Media", "Other" ]
+    },
+    "custAcctMgmtIntroSourceDetails" : {
+      "displayName" : "Intro Source - Details",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "custAcctMgmtInactiveReason" : {
+      "displayName" : "Customer Inactive Reason",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "custAcctMgmtBlacklistReason" : {
+      "displayName" : "custAcctMgmtBlacklistReason",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "customerAssociations" : {
+      "displayName" : "Customer Associations",
+      "type" : "CustomerAssociation*"
+    },
+    "custDelegatedAuthorityFlag" : {
+      "displayName" : "Is there a delegated authority to act on this customer account",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "custAcctPriorCustRefNum" : {
+      "displayName" : "Previous Customer Reference",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "delegatedAuthority" : {
+      "displayName" : "Delegated Authority",
+      "type" : "DelegatedAuthority*",
+      "scope" : "P"
+    },
+    "customerVulnerability" : {
+      "displayName" : "Customer Vulnerability",
+      "type" : "CustomerVulnerability",
+      "scope" : "P"
+    },
+    "previousInsurerDetails" : {
+      "displayName" : "Previous Insurer Details",
+      "type" : "PreviousInsurerDetails",
+      "scope" : "P"
+    },
+    "broker" : {
+      "displayName" : "Broker",
+      "type" : "AccountBrokerDetails?",
+      "scope" : "P"
+    },
+    "personCustomerId" : {
+      "displayName" : "Customer ID",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "customerType" : {
+      "displayName" : "Customer Type",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "N/A",
+      "maxLength" : 20000,
+      "options" : [ "VIP", "Staff", "N/A" ]
+    }
+  },
+  "defaultInvoiceDocument" : "PolicyInvoice",
+  "invoiceNumberingPlan" : "ClassicInvoiceNumberingPlan"
+}

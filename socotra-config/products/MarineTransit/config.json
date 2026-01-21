@@ -1,0 +1,15 @@
+{
+  "extend" : "BaseProduct",
+  "abstract" : false,
+  "defaultTermDuration" : 0,
+  "displayName" : "Single Transit Marine",
+  "contents" : [ "MarineTransitVehicleExposure+" ],
+  "documents" : [ "TransitPolicyWording" ],
+  "data" : {
+    "marineTransitDetails" : {
+      "displayName" : "Marine Transit Details",
+      "type" : "MarineTransitDetails",
+      "scope" : "P"
+    }
+  }
+}

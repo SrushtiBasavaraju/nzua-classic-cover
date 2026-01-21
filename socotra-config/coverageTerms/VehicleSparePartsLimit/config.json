@@ -1,0 +1,24 @@
+{
+  "type" : "limit",
+  "displayName" : "Vehicle Spare Parts",
+  "options" : {
+    "cc_vehicleSparePartsLimit" : {
+      "displayName" : "Limit $5,000 (Motorcycle Limit $2,500). Excess $250 each and every claim",
+      "value" : 5000,
+      "tag" : "Limit $5,000 (Motorcycle Limit $2,500). Excess $250 each and every claim",
+      "displayHints" : {
+        "displayName" : "Limit $5,000 (Motorcycle Limit $2,500). Excess $250 each and every claim",
+        "displayOrder" : -1
+      }
+    },
+    "motorcycle_vehicleSparePartsLimit" : {
+      "displayName" : "Limit $2,500. Excess $250 each and every claim",
+      "value" : 2500,
+      "tag" : "Limit $2,500. Excess $250 each and every claim",
+      "displayHints" : {
+        "displayName" : "Limit $2,500. Excess $250 each and every claim",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

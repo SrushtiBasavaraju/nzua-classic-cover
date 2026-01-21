@@ -1,0 +1,23 @@
+{
+  "displayName" : "Cancellation Details",
+  "abstract" : false,
+  "data" : {
+    "cancellationReason" : {
+      "displayName" : "Cancellation Reason",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "cancellationDate" : {
+      "displayName" : "Cancellation Date",
+      "type" : "datetime?",
+      "scope" : "P"
+    },
+    "cancelledBy" : {
+      "displayName" : "Cancelled By",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

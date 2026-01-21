@@ -1,0 +1,5 @@
+{
+  "generateAutoRenewals" : true,
+  "renewalCreateLeadDays" : 42,
+  "newTermDuration" : 365
+}

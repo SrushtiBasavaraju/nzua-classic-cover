@@ -1,0 +1,7 @@
+{
+  "displayName" : "ReportDocu",
+  "scope" : "policy",
+  "format" : "pdf",
+  "rendering" : "prerendered",
+  "pageSize" : "letter"
+}

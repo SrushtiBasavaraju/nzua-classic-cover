@@ -1,0 +1,24 @@
+{
+  "type" : "limit",
+  "displayName" : "Vehicle Change",
+  "options" : {
+    "motorcycle_vehicleChangeLimit" : {
+      "displayName" : "Advised within 30 days after buying replacement, limit $75,000",
+      "value" : 75000,
+      "tag" : "Advised within 30 days after buying replacement, limit $75,000",
+      "displayHints" : {
+        "displayName" : "Advised within 30 days after buying replacement, limit $75,000",
+        "displayOrder" : -1
+      }
+    },
+    "cc_vehicleChangeLimit" : {
+      "displayName" : "Advised within 30 days after buying replacement, limit $75,000",
+      "value" : 75000,
+      "tag" : "Advised within 30 days after buying replacement, limit $75,000",
+      "displayHints" : {
+        "displayName" : "Advised within 30 days after buying replacement, limit $75,000",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

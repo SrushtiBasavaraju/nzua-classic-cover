@@ -1,0 +1,25 @@
+{
+  "displayName" : "Customer Association",
+  "abstract" : false,
+  "data" : {
+    "associationLink" : {
+      "displayName" : "Association Link",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "associationType" : {
+      "displayName" : "Association Type",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Child / Parent", "Spouse / Partner", "Other Family", "Business Association", "Trust Association", "Other" ]
+    },
+    "notes" : {
+      "displayName" : "Notes",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

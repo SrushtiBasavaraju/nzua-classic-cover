@@ -1,0 +1,28 @@
+{
+  "displayName" : "Driver Training Program Details",
+  "abstract" : false,
+  "data" : {
+    "driverTrainingProgram" : {
+      "displayName" : "Driver Training Programme",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "driverTrainingProgramEvent" : {
+      "displayName" : "Driver Training Programme Event",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "driverTrainingProgramOrganiser" : {
+      "displayName" : "Driver Training Programme Organiser",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "driverTrainingProgramDate" : {
+      "displayName" : "Driver Training Programme Date",
+      "type" : "date?",
+      "scope" : "P"
+    }
+  }
+}

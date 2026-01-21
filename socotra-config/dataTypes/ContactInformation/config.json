@@ -1,0 +1,54 @@
+{
+  "displayName" : "Contact Information",
+  "abstract" : false,
+  "data" : {
+    "addressLine1" : {
+      "displayName" : "Address Line 1",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "addressLine2" : {
+      "displayName" : "Address Line 2",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "addressPostCode" : {
+      "displayName" : "Address - Post Code",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "custPhoneNumber" : {
+      "displayName" : "Phone Number",
+      "type" : "string*",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "custEmailAddress" : {
+      "displayName" : "Email Address",
+      "type" : "string*",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "addressSuburbSuburb" : {
+      "displayName" : "Address - Suburb",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "addressCityRegion" : {
+      "displayName" : "Address - City/Region",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "addressCountry" : {
+      "displayName" : "Address - Country",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    }
+  }
+}

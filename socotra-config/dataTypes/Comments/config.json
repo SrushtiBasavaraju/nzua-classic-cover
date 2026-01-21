@@ -1,0 +1,17 @@
+{
+  "displayName" : "Comments",
+  "abstract" : false,
+  "data" : {
+    "notes" : {
+      "displayName" : "Notes",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "dateNoted" : {
+      "displayName" : "Note Date",
+      "type" : "date",
+      "scope" : "P"
+    }
+  }
+}

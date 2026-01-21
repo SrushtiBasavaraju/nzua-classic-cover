@@ -1,0 +1,5 @@
+{
+  "abstract" : false,
+  "displayName" : "Prestige - Third Party Only",
+  "coverageTerms" : [ "RoadClearingCostsLimit?", "ProtectionAgainstUninsuredDriversLimit?", "PropertyDamageLimit?", "BodilyInjuryLimit?", "HiredVehiclesLimit?", "CourtesyVehicleLimit?", "InvalidationLimit?" ]
+}

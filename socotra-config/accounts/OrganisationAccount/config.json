@@ -1,0 +1,129 @@
+{
+  "displayName" : "Organisation",
+  "abstract" : false,
+  "data" : {
+    "organisationName" : {
+      "displayName" : "Organisation Name",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "N/A",
+      "maxLength" : 20000
+    },
+    "organisationTradingName" : {
+      "displayName" : "Trading Name",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "organisationNZBN" : {
+      "displayName" : "NZBN (New Zealand Business Number)",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "organisationDateofIncorporation" : {
+      "displayName" : "Date of Incorporation",
+      "type" : "date?",
+      "scope" : "P"
+    },
+    "organisationContactPerson" : {
+      "displayName" : "Contact Person",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "custAcctMgmtCustomerStatus" : {
+      "displayName" : "Customer Status",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Prospect", "Active", "Inactive", "Blacklist" ]
+    },
+    "custAcctMgmtIntroSource" : {
+      "displayName" : "Intro Source",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Broker", "Car Club", "Car Show / Event", "Motor Trade", "Client Referral", "Website", "Social Media", "Other" ]
+    },
+    "custAcctMgmtIntroSourceDetails" : {
+      "displayName" : "Intro Source - Details",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "custAcctMgmtInactiveReason" : {
+      "displayName" : "Customer Inactive Reason",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "custAcctMgmtBlacklistReason" : {
+      "displayName" : "custAcctMgmtBlacklistReason",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "custAcctPriorCustRefNum" : {
+      "displayName" : "Previous Customer Reference",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "contactInformation" : {
+      "displayName" : "Contact Information",
+      "type" : "ContactInformation",
+      "scope" : "P"
+    },
+    "customerGroup" : {
+      "displayName" : "CustomerGroup",
+      "type" : "CustomerGroup*",
+      "scope" : "P"
+    },
+    "customerAssociations" : {
+      "displayName" : "Customer Associations",
+      "type" : "CustomerAssociation*",
+      "scope" : "P"
+    },
+    "custDelegatedAuthorityFlag" : {
+      "displayName" : "Is there a delegated authority to act on this customer account",
+      "type" : "boolean",
+      "scope" : "P"
+    },
+    "delegatedAuthority" : {
+      "displayName" : "Delegated Authority",
+      "type" : "DelegatedAuthority*",
+      "scope" : "P"
+    },
+    "previousInsurerDetails" : {
+      "displayName" : "Previous Insurer Details",
+      "type" : "PreviousInsurerDetails",
+      "scope" : "P"
+    },
+    "broker" : {
+      "displayName" : "Broker",
+      "type" : "AccountBrokerDetails?",
+      "scope" : "P"
+    },
+    "distributionChannel" : {
+      "displayName" : "Distribution Channel",
+      "type" : "DistributionChannel",
+      "scope" : "P"
+    },
+    "organisationCustomerId" : {
+      "displayName" : "Organisation Customer ID",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "customerType" : {
+      "displayName" : "Customer Type",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "N/A",
+      "maxLength" : 20000,
+      "options" : [ "VIP", "Staff", "N/A" ]
+    }
+  },
+  "invoiceNumberingPlan" : "ClassicInvoiceNumberingPlan"
+}

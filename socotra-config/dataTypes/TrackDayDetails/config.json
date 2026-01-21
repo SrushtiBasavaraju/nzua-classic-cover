@@ -1,0 +1,54 @@
+{
+  "displayName" : "Track Day Details",
+  "abstract" : false,
+  "data" : {
+    "trackDayEventSelection" : {
+      "displayName" : "Event Selection",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Motor Car Track Day", "Motorbike Track Day", "Classic Drag Day" ]
+    },
+    "eventName" : {
+      "displayName" : "Event Name",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "eventDate" : {
+      "displayName" : "Event Date",
+      "type" : "date",
+      "scope" : "P"
+    },
+    "eventWebsiteURL" : {
+      "displayName" : "Event Website",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "eventLevel" : {
+      "displayName" : "Event Level / Group / Class Participating In",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "eventTrackLocation" : {
+      "displayName" : "Event Track Name & Location",
+      "type" : "string+",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Hampton Downs", "Classic Drag Day", "Taupo Motorsport Park", "Highlands Motorsport Park", "Manfield Circuit Chris Amon", "Ruapuna Motorsport Park", "Teretonga Park Raceway", "Levels Motor Raceway", "Meremere Dragway", "Other (please specify)" ]
+    },
+    "eventOtherTrackLocation" : {
+      "displayName" : "Event Track Name & Location",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "eventDriverDetails" : {
+      "displayName" : "Event Driver Details",
+      "type" : "TrackDayDriverDetails",
+      "scope" : "P"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "category" : "nonFinancial",
+  "handling" : "flat",
+  "invoicing" : "next",
+  "transactionBundlingEnabled" : false
+}

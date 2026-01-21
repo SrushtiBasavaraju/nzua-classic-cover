@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Emergency Repairs",
+  "options" : {
+    "pc_emergencyRepairsLimit" : {
+      "displayName" : "Reasonable Costs to make vehicle roadworthy to enable completion of the journey",
+      "value" : 0,
+      "tag" : "Limit: Reasonable Costs to make vehicle roadworthy to enable completion of the journey",
+      "displayHints" : {
+        "displayName" : "Reasonable Costs to make vehicle roadworthy to enable completion of the journey",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

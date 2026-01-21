@@ -1,0 +1,5 @@
+{
+  "abstract" : false,
+  "displayName" : "Classic - Third Party, Fire and Theft Cover",
+  "coverageTerms" : [ "PartsAvailabilityLimit?", "AccessoriesLimit?", "ForestRuralFiresLimit?", "SalvageLimit?" ]
+}

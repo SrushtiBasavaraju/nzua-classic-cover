@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Registration and Road User Charges",
+  "options" : {
+    "pc_registrationAndRoadUserChargesLimit" : {
+      "displayName" : "Limit $300,000, notification required within 30 days of purchase",
+      "value" : 300000,
+      "tag" : "Limit $300,000, notification required within 30 days of purchase",
+      "displayHints" : {
+        "displayName" : "Limit $300,000, notification required within 30 days of purchase",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

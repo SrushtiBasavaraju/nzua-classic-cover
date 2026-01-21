@@ -1,0 +1,8 @@
+{
+  "extend" : "BaseProduct",
+  "abstract" : false,
+  "defaultTermDuration" : 0,
+  "displayName" : "Classic Cover",
+  "contents" : [ "ClassicVehicleExposure+", "TrailerExposure*", "RoadsideAssistanceExposure?", "GTClubMembershipExposure?" ],
+  "documents" : [ "ClassicCoverPolicyWording", "ClassicPreRenewal", "RoadsideAssistancePolicyWording", "ClassicPolicySchedule", "ClassicQuoteSchedule", "ClassicProposalForm" ]
+}

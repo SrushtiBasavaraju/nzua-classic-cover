@@ -1,0 +1,17 @@
+{
+  "columns" : {
+    "mileage" : {
+      "dataType" : "string",
+      "makeDistinct" : false
+    },
+    "base" : {
+      "dataType" : "decimal",
+      "makeDistinct" : false
+    },
+    "serviceMargin" : {
+      "dataType" : "decimal",
+      "makeDistinct" : false
+    }
+  },
+  "selectionTimeBasis" : "termStartTime"
+}

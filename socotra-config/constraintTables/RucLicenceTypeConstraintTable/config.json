@@ -1,0 +1,13 @@
+{
+  "columns" : {
+    "code" : {
+      "dataType" : "string",
+      "makeDistinct" : false
+    },
+    "translation" : {
+      "dataType" : "string",
+      "makeDistinct" : false
+    }
+  },
+  "selectionTimeBasis" : "termStartTime"
+}

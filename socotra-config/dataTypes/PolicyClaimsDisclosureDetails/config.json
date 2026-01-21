@@ -1,0 +1,41 @@
+{
+  "displayName" : "Claims Disclosure Details",
+  "abstract" : false,
+  "data" : {
+    "policyDisclosureClaimDate" : {
+      "displayName" : "Claim / Loss Date",
+      "type" : "date?",
+      "scope" : "P"
+    },
+    "policyDisclosureCauseOfLoss" : {
+      "displayName" : "Cause of Loss",
+      "type" : "string*",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Collision while driving – at  fault", "Collision while driving – not at fault", "Damage whilst parked", "Damaged in Transit", "Fire damage", "Window/Glass", "Keys & Locks", "Accidental Damage", "Malicious Damage", "Storm/Natural disaster damage", "Theft / Attempted Theft", "Other" ]
+    },
+    "policyDisclosureLossLocation" : {
+      "displayName" : "Did the loss occur at the vehicles storage location?",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "policyDisclosureExcessPaidFlag" : {
+      "displayName" : "Was an excess paid?",
+      "type" : "boolean?",
+      "scope" : "P"
+    },
+    "policyDisclosureClaimCost" : {
+      "displayName" : "Cost of Claim",
+      "type" : "string*",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Under $5,750", "$5,750 - $11,500", "$11,500 - $28,750", "$28,750 - $57,500", "Over $57,500" ]
+    },
+    "policyDisclosureClaimCostOver50k" : {
+      "displayName" : "Cost of Claim Over $57,500",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    }
+  }
+}

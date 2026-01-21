@@ -1,0 +1,8 @@
+{
+  "extend" : "BaseProduct",
+  "abstract" : false,
+  "defaultTermDuration" : 0,
+  "displayName" : "Prestige Cover",
+  "contents" : [ "PrestigeVehicleExposure+", "TrailerExposure*", "RoadsideAssistanceExposure?", "GTClubMembershipExposure?" ],
+  "documents" : [ "PrestigePolicySchedule", "RoadsideAssistancePolicyWording", "PrestigePreRenewal", "PrestigeQuoteSchedule", "PrestigePolicyWording", "ClassicProposalForm" ]
+}

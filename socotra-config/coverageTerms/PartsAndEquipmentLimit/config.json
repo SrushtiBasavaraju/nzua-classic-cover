@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Parts and Equipment",
+  "options" : {
+    "pc_partsAndEquipmentLimit" : {
+      "displayName" : "Limit $6,000 in total per item and per event, Excess $250",
+      "value" : 6000,
+      "tag" : "Limit $6,000 in total per item and per event, Excess $250",
+      "displayHints" : {
+        "displayName" : "Limit $6,000 in total per item and per event, Excess $250",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

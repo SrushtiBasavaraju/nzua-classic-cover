@@ -1,0 +1,43 @@
+{
+  "displayName" : "Address",
+  "abstract" : false,
+  "data" : {
+    "addressLine1" : {
+      "displayName" : "Address Line 1",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "Not Indicated",
+      "maxLength" : 20000
+    },
+    "addressLine2" : {
+      "displayName" : "Address Line 2",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "suburb" : {
+      "displayName" : "Suburb",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "city" : {
+      "displayName" : "City",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "postcode" : {
+      "displayName" : "Postcode",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "storageSameAsAccountHolder" : {
+      "displayName" : "Storage same as account holder?",
+      "type" : "boolean",
+      "scope" : "P",
+      "defaultValue" : "true"
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Emergency Accommodation",
+  "options" : {
+    "pc_emergencyAccomodationLimit" : {
+      "displayName" : "Limit Reasonable Costs for overnight accommodation",
+      "value" : 0,
+      "tag" : "Limit Reasonable Costs for overnight accommodation",
+      "displayHints" : {
+        "displayName" : "Limit Reasonable Costs for overnight accommodation",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

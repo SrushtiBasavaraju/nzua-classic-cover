@@ -1,0 +1,5 @@
+{
+  "abstract" : false,
+  "displayName" : "Motorcycle - Third Party Only",
+  "coverageTerms" : [ "PartsAvailabilityLimit?", "AccessoriesLimit?", "ForestRuralFiresLimit?", "SalvageLimit?" ]
+}

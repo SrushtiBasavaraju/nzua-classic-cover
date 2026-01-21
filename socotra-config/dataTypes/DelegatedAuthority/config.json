@@ -1,0 +1,48 @@
+{
+  "displayName" : "Delegated Authority",
+  "abstract" : false,
+  "data" : {
+    "custDelegatedAuthorityLinkedCustomerAcct" : {
+      "displayName" : "Linked Customer account",
+      "type" : "string?",
+      "maxLength" : 20000
+    },
+    "custDelegatedAuthorityLegalName" : {
+      "displayName" : "Full Legal Name of Authority",
+      "type" : "string?",
+      "maxLength" : 20000
+    },
+    "custDelegatedAuthorityDOB" : {
+      "displayName" : "Date of Birth",
+      "type" : "date?"
+    },
+    "custDelegatedAuthorityIdType" : {
+      "displayName" : "Identification Type",
+      "type" : "string?",
+      "maxLength" : 20000,
+      "options" : [ "Drivers License", "NZ Passport" ]
+    },
+    "custDelegatedAuthorityIdRef" : {
+      "displayName" : "Identification Reference",
+      "type" : "string?",
+      "maxLength" : 20000
+    },
+    "custDelegatedAuthorityProofofAuthority" : {
+      "displayName" : "Proof of Authority",
+      "type" : "string?",
+      "maxLength" : 20000,
+      "options" : [ "Power of Attorney", "Court Order", "Signed Delegated Authority Form" ]
+    },
+    "custDelegatedAuthorityScopeofAuthority" : {
+      "displayName" : "Scope of Authority - Information Only",
+      "type" : "string?",
+      "maxLength" : 20000,
+      "options" : [ "Inform Only", "Authority to Make Changes", "Both" ]
+    },
+    "custDelegatedAuthorityNotes" : {
+      "displayName" : "Delegated Authority Notes",
+      "type" : "string?",
+      "maxLength" : 20000
+    }
+  }
+}

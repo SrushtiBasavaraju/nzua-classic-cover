@@ -1,0 +1,6 @@
+{
+  "extend" : "BaseVehicleExposure",
+  "abstract" : false,
+  "displayName" : "Motorcycle - Vehicle Exposure",
+  "contents" : [ "MotorFullCover?", "RestorationLaidUp?", "MotorTPFT?", "MotorcycleOffRoad?", "MotorTPO?", "MotorDedicatedCompetitionCover?" ]
+}

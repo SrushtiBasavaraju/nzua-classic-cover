@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Inability to Drive",
+  "options" : {
+    "pc_inabilityToDriveLimit" : {
+      "displayName" : "Limit $2,000 for costs incurred in a maximum period of 12 months from the date of your accepted claim",
+      "value" : 2000,
+      "tag" : "Limit $2,000 for costs incurred in a maximum period of 12 months from the date of your accepted claim",
+      "displayHints" : {
+        "displayName" : "Limit $2,000 for costs incurred in a maximum period of 12 months from the date of your accepted claim",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

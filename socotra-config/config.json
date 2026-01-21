@@ -1,0 +1,19 @@
+{
+  "defaultTimeZone" : "NZ",
+  "defaultCurrency" : "NZD",
+  "defaultTermDuration" : 365,
+  "defaultInstallmentPlan" : "Standard",
+  "defaultDurationBasis" : "days",
+  "defaultBillingTrigger" : "issue",
+  "defaultBackdatedInstallmentsBilling" : "deferDueDate",
+  "defaultDelinquencyPlan" : "Standard",
+  "defaultAutoRenewalPlan" : "DefaultAutoRenewalPlan",
+  "defaultExcessCreditPlan" : "Standard",
+  "defaultAuxDataSettings" : "CustomerIDSetting",
+  "defaultShortfallTolerancePlan" : "DefaultShortfall",
+  "enableSerialInvoiceNumbering" : true,
+  "enableEntityAnonymization" : false,
+  "defaultScheduleUploadErrorsLimit" : 1,
+  "customFonts" : [ "montserrat", "opensans", "montserratbold", "montserratblack", "arialblack", "verdana", "segoeui" ],
+  "defaultInvoiceDocument" : "PolicyInvoice"
+}

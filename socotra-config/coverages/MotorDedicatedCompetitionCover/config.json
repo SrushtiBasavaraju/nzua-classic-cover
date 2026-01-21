@@ -1,0 +1,6 @@
+{
+  "extend" : "DedicatedCompetitionCover",
+  "abstract" : false,
+  "displayName" : "Motorcycle - Dedicated Competition Vehicle Cover",
+  "coverageTerms" : [ "PartsAvailabilityLimit?", "AccessoriesLimit?", "ForestRuralFiresLimit?", "VehicleSparePartsLimit?", "TrailersLimit?", "SalvageLimit?" ]
+}

@@ -1,0 +1,7 @@
+{
+  "displayName" : "Insurance Policy Wording",
+  "scope" : "policy",
+  "format" : "pdf",
+  "rendering" : "prerendered",
+  "trigger" : "issued"
+}

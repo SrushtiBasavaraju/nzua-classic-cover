@@ -1,0 +1,16 @@
+{
+  "abstract" : false,
+  "displayName" : "Targa Tour",
+  "data" : {
+    "targaTourDetails" : {
+      "displayName" : "Targa Tour Details",
+      "type" : "TargaTourDetails",
+      "scope" : "P"
+    },
+    "bespokeTerms" : {
+      "displayName" : "Bespoke Terms",
+      "type" : "CustomCoverageTerm*",
+      "scope" : "P"
+    }
+  }
+}

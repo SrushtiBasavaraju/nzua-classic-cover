@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Hired Vehicles",
+  "options" : {
+    "pc_hiredVehiclesLimit" : {
+      "displayName" : "Included - refer to Policy Wording",
+      "value" : 0,
+      "tag" : "Included - refer to Policy Wording",
+      "displayHints" : {
+        "displayName" : "Included - refer to Policy Wording",
+        "displayOrder" : -1
+      }
+    }
+  }
+}

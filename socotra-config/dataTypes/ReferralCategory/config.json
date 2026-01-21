@@ -1,0 +1,65 @@
+{
+  "displayName" : "Referral Category",
+  "abstract" : false,
+  "data" : {
+    "modifiedVehicle" : {
+      "displayName" : "Modified Vehicle",
+      "type" : "boolean",
+      "defaultValue" : "true"
+    },
+    "accompanied" : {
+      "displayName" : "Under 25 driver Accompanied",
+      "type" : "boolean",
+      "defaultValue" : "false"
+    },
+    "unAccompanied" : {
+      "displayName" : "Under 25 driver Unaccompanied",
+      "type" : "boolean",
+      "defaultValue" : "false"
+    },
+    "unGaraged" : {
+      "displayName" : "Vehicles un-garaged - Offstreet/Carport",
+      "type" : "boolean",
+      "defaultValue" : "false"
+    },
+    "garaged" : {
+      "displayName" : "Vehicles garaged - On Street",
+      "type" : "boolean",
+      "defaultValue" : "false"
+    },
+    "criminalConvictions" : {
+      "displayName" : "Criminal Convictions",
+      "type" : "boolean",
+      "defaultValue" : "false"
+    },
+    "lossOfLicense" : {
+      "displayName" : "Loss of License",
+      "type" : "boolean",
+      "defaultValue" : "false"
+    },
+    "drinkDriving" : {
+      "displayName" : "Drink Driving",
+      "type" : "boolean"
+    },
+    "claims" : {
+      "displayName" : "Claims",
+      "type" : "boolean",
+      "defaultValue" : "false"
+    },
+    "dCInsurance" : {
+      "displayName" : "Declined or Cancelled Insurance",
+      "type" : "boolean",
+      "defaultValue" : "false"
+    },
+    "accomRisks" : {
+      "displayName" : "Accomodation Risks",
+      "type" : "boolean",
+      "defaultValue" : "false"
+    },
+    "bankruptcy" : {
+      "displayName" : "Bankruptcy",
+      "type" : "boolean",
+      "defaultValue" : "false"
+    }
+  }
+}

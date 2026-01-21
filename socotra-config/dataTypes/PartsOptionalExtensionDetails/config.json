@@ -1,0 +1,40 @@
+{
+  "displayName" : "Parts Optional Extension Details",
+  "abstract" : false,
+  "data" : {
+    "partsSumInsured" : {
+      "displayName" : "Parts Extension Sum Insured",
+      "type" : "decimal",
+      "scope" : "P",
+      "defaultValue" : "0"
+    },
+    "partsDetails" : {
+      "displayName" : "Parts Details",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "N/A",
+      "maxLength" : 20000
+    },
+    "partsStorage" : {
+      "displayName" : "Parts Storage",
+      "type" : "string+",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Locked & Secured in Garage", "Other - Please Specify", "N/A" ]
+    },
+    "partsStorageOther" : {
+      "displayName" : "Parts Storage - Other",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "None",
+      "maxLength" : 20000
+    },
+    "partsAssociatedVehicles" : {
+      "displayName" : "Associated Vehicles",
+      "type" : "string",
+      "scope" : "P",
+      "defaultValue" : "N/A",
+      "maxLength" : 20000
+    }
+  }
+}

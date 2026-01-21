@@ -1,0 +1,13 @@
+{
+  "displayName" : "Distribution Channel",
+  "abstract" : false,
+  "data" : {
+    "channel" : {
+      "displayName" : "Channel",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "Direct", "Broker" ]
+    }
+  }
+}

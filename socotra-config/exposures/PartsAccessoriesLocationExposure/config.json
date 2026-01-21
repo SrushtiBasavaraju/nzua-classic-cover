@@ -1,0 +1,78 @@
+{
+  "abstract" : false,
+  "displayName" : "(Parts/Accessories) Location Exposure",
+  "charges" : [ "bookUnderwriterPremium", "bookServiceMargin", "bookCompanyPremium", "bookFENZLevy", "bookInvoiceGST", "bookInvoicePremium", "expiringUnderwriterPremium", "expiringServiceMargin", "expiringCompanyPremium", "expiringFENZLevy", "expiringInvoiceGST", "expiringInvoicePremium", "claimsAdjustment", "expiringGapToBook", "fAPGapToBook", "activeRenewalMultiplier", "inflightRenewalMultiplier", "packageDiscount", "renewalBookCompanyPremium", "renewalBookFENZLevy", "renewalBookGapToBook", "renewalBookInvoiceGST", "renewalBookInvoicePremium", "renewalBookServiceMargin", "renewalBookUnderwriterPremium", "serviceMarginAdjustment", "underwriterPremiumAdjustment", "brokerageAmount", "brokerageGST", "brokerageRate", "companyPremium", "fACompanyPremium", "fAFENZLevy", "fAInvoiceGST", "fAInvoicePremium", "fAServiceMargin", "fAUnderwriterPremium", "fENZLevy", "insurerFENZLevy", "insurerGST", "insurerNetPremium", "insurerTotal", "invoiceGST", "invoicePremium", "referralPartnerAmount", "referralPartnerCommissionRate", "referralPartnerGST", "serviceMargin", "underwriterCommissionAmount", "underwriterCommissionGST", "underwriterCommissionRate", "underwriterPremium", "standardExcess" ],
+  "data" : {
+    "address" : {
+      "displayName" : "Risk Address",
+      "type" : "Address",
+      "scope" : "P"
+    },
+    "vehicleClassification" : {
+      "displayName" : "Vehicle Classification",
+      "type" : "string",
+      "scope" : "P",
+      "maxLength" : 20000,
+      "options" : [ "VVC", "HRC", "C1", "C2", "C3", "C4", "MOD", "CLS_TRK", "MD_TRK", "MCC", "EXO", "PRS", "ACO", "MOD_MDN", "MCCM", "MCM", "KART", "TRL", "SPA", "ACC" ]
+    },
+    "sparePartsUIFlag" : {
+      "displayName" : "Would you like to add spare parts?",
+      "type" : "boolean",
+      "scope" : "P",
+      "defaultValue" : "false"
+    },
+    "partsOptionalExtensionDetails" : {
+      "displayName" : "Parts Optional Extension Details",
+      "type" : "PartsOptionalExtensionDetails",
+      "scope" : "P"
+    },
+    "accessoriesUIFlag" : {
+      "displayName" : "Would you like to add accessories?",
+      "type" : "boolean",
+      "scope" : "P",
+      "defaultValue" : "false"
+    },
+    "accessoriesOptionalExtensionDetails" : {
+      "displayName" : "Accessories Optional Extension Details",
+      "type" : "AccessoriesOptionalExtensionDetails?",
+      "scope" : "P"
+    },
+    "totalSumInsured" : {
+      "displayName" : "(Parts/Accessories) Location Sum Insured",
+      "type" : "decimal",
+      "scope" : "P"
+    },
+    "underwritingDetails" : {
+      "displayName" : "Underwriting Details",
+      "type" : "UnderwritingDetails?",
+      "scope" : "P"
+    },
+    "insurerShortName" : {
+      "displayName" : "Insurer Short Name",
+      "type" : "string?",
+      "scope" : "P",
+      "maxLength" : 20000
+    },
+    "aggregatedAdditionalTerms" : {
+      "displayName" : "Aggregated Additional Terms",
+      "type" : "AggregatedAdditionalTerms",
+      "scope" : "P"
+    },
+    "bespokeTerms" : {
+      "displayName" : "Bespoke Terms",
+      "type" : "CustomCoverageTerm*",
+      "scope" : "P"
+    },
+    "overrideDetails" : {
+      "displayName" : "Override Details",
+      "type" : "OverrideDetails?",
+      "scope" : "P"
+    },
+    "overrideFlag" : {
+      "displayName" : "Override Flag",
+      "type" : "boolean",
+      "scope" : "P",
+      "defaultValue" : "false"
+    }
+  }
+}

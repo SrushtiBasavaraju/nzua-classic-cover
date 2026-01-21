@@ -1,0 +1,15 @@
+{
+  "type" : "limit",
+  "displayName" : "Leased Vehicle",
+  "options" : {
+    "pc_medicalExpensesLimit" : {
+      "displayName" : "Limit $750",
+      "value" : 750,
+      "tag" : "Limit $750",
+      "displayHints" : {
+        "displayName" : "Limit $750",
+        "displayOrder" : -1
+      }
+    }
+  }
+}
